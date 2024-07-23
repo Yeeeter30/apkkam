@@ -6,6 +6,9 @@
         body {
             margin: 0;
             font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
         }
         .top-bar {
             background-color: black;
@@ -19,12 +22,33 @@
             height: 50px;
             margin-right: 20px;
         }
+        .content {
+            flex: 1;
+        }
+        .footer {
+            background-color: #f1f1f1;
+            padding: 20px;
+            text-align: center;
+        }
+        .footer a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: black;
+            font-size: 18px;
+        }
     </style>
 </head>
 <body>
     <div class="top-bar">
         <img src="logo.png" alt="Logo">
         <span>apkkam</span>
+    </div>
+    <div class="content">
+        <!-- Main content goes here -->
+    </div>
+    <div class="footer">
+        <a href="tos.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
     </div>
 </body>
 </html>
