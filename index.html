@@ -18,10 +18,20 @@
             align-items: center;
             font-size: 24px;
             width: 100%;
+            position: relative; /* Add relative positioning for positioning button */
         }
         .top-bar img {
             height: 50px;
             margin-right: 20px;
+        }
+        .top-bar .button {
+            background-color: #4CAF50; /* Green color */
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-left: auto; /* Push button to the right */
         }
         .content {
             flex: 1;
@@ -46,6 +56,7 @@
     <div class="top-bar">
         <img src="logo.png" alt="Logo">
         <span>apkkam</span>
+        <button class="button" onclick="location.href='mods.html'">Mods</button>
     </div>
     <div class="content">
         <!-- Main content goes here -->
