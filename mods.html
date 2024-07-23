@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mods - APKKAM</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .top-bar {
+            background-color: black;
+            color: white;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            font-size: 24px;
+            width: 100%;
+            position: relative;
+        }
+        .top-bar img {
+            height: 50px;
+            margin-right: 20px;
+        }
+        .top-bar .button {
+            background-color: #4CAF50; /* Green color */
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-left: auto; /* Push button to the right */
+        }
+        .top-bar .back-button {
+            background-color: #f44336; /* Red color */
+            color: white;
+        }
+        .image-button {
+            display: block;
+            margin: 20px auto;
+            width: 150px; /* Adjust width as needed */
+            border: none;
+            cursor: pointer;
+        }
+        .content {
+            flex: 1;
+            text-align: center;
+            padding: 20px;
+        }
+        .footer {
+            background-color: #d3d3d3; /* Gray color */
+            padding: 10px; /* Padding for spacing */
+            text-align: center;
+            width: 100%;
+            position: relative;
+            bottom: 0;
+        }
+        .footer a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: black;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <img src="logo.png" alt="Logo">
+        <span>Mods</span>
+        <button class="button back-button" onclick="location.href='index.html'">Back</button>
+        <button class="button" onclick="location.href='mods.html'">Mods</button>
+    </div>
+    <div class="content">
+        <a href="https://gofile.io/d/oDyt3V">
+            <img src="hillclimb1.png" alt="Image Button" class="image-button">
+        </a>
+    </div>
+    <div class="footer">
+        <a href="tos.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+    </div>
+</body>
+</html>
