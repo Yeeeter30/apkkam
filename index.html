@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Top Bar with Logo</title>
+    <title>APKKAM</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
     <style>
         body {
             margin: 0;
@@ -26,15 +27,26 @@
             flex: 1;
         }
         .footer {
-            background-color: #f1f1f1;
-            padding: 20px;
+            background-color: #d3d3d3; /* Gray color */
+            padding: 10px; /* Reduced padding */
             text-align: center;
+            position: relative; /* Position relative for absolute positioning of buttons */
+            bottom: 0;
+            width: 100%;
         }
         .footer a {
             margin: 0 10px;
             text-decoration: none;
             color: black;
             font-size: 18px;
+        }
+        .footer-wrapper {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            padding: 10px;
+            background-color: #d3d3d3;
+            text-align: center;
         }
     </style>
 </head>
@@ -46,9 +58,11 @@
     <div class="content">
         <!-- Main content goes here -->
     </div>
-    <div class="footer">
-        <a href="tos.html">Terms of Service</a>
-        <a href="privacy.html">Privacy Policy</a>
+    <div class="footer-wrapper">
+        <div class="footer">
+            <a href="APKKAM.vercel.app/tos">Terms of Service</a>
+            <a href="APKKAM.vercel.app/privacy">Privacy Policy</a>
+        </div>
     </div>
 </body>
 </html>
