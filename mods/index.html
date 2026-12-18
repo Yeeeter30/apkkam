@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mods · apkkam</title>
+  <meta name="description" content="Browse and download mods.">
+  <meta name="theme-color" content="#0b0d10">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html"><img src="../assets/img/logo-mark.png" alt="">apkkam</a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="../mods/index.html" aria-current="page">Mods</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="section-head"><h1 style="margin:0">Mods</h1></div>
+
+      <div class="toolbar">
+        <label class="sr-only" for="mod-search">Search mods</label>
+        <input class="search" id="mod-search" type="search" placeholder="Search mods…" autocomplete="off">
+        <div class="chips" id="mod-chips" role="group" aria-label="Filter by tag"></div>
+      </div>
+
+      <div class="grid" id="mod-grid" data-root="../"></div>
+      <p class="empty" id="mod-empty" hidden>No mods match your search.</p>
+
+      <p class="notice">Downloads are hosted on third-party services and open in a new tab. Scan files before installing, and only install apps you trust.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span id="year">2026</span> apkkam</span>
+      <nav aria-label="Legal">
+        <a href="../legal/terms.html">Terms of Service</a>
+        <a href="../legal/privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="../assets/js/mods-data.js"></script>
+  <script src="../assets/js/mods.js"></script>
+</body>
+</html>
